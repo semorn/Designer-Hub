@@ -1,0 +1,107 @@
+.grid {
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.grid.dark {
+  background-color: #1e1e1e;
+}
+
+.category-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #666666;
+  margin-bottom: 16px;
+  padding-left: 8px;
+  border-left: 3px solid #7c3aed;
+}
+
+.grid.dark .category-title {
+  color: #cccccc;
+  border-left-color: #9333ea;
+}
+
+.grid-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* 全部书签样式 */
+.all-bookmarks-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.category-section {
+  margin-bottom: 20px;
+}
+
+.category-section-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #666666;
+  margin-bottom: 16px;
+  padding-left: 8px;
+  border-left: 3px solid #7c3aed;
+}
+
+.grid.dark .category-section-title {
+  color: #cccccc;
+  border-left-color: #9333ea;
+}
+
+.category-section-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    padding: 16px;
+  }
+  
+  .grid-content {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  
+  .category-section-cards {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  
+  .category-title {
+    font-size: 20px;
+  }
+  
+  .category-section-title {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    padding: 12px;
+  }
+  
+  .grid-content {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .category-section-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .category-title {
+    font-size: 18px;
+  }
+  
+  .category-section-title {
+    font-size: 14px;
+  }
+}

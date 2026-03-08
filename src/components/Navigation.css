@@ -1,0 +1,398 @@
+.navigation {
+  width: 240px;
+  height: 100vh;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.fixed-top-section {
+  flex-shrink: 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  z-index: 10;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 80px;
+}
+
+.navigation.dark .fixed-top-section {
+  background-color: #1e1e1e;
+  border-bottom: 1px solid #333333;
+}
+
+
+
+.navigation.dark {
+  background-color: #1e1e1e;
+  border-right: 1px solid #333333;
+}
+
+.top-section {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.bottom-section {
+  flex-shrink: 0;
+  padding: 0 20px 20px 20px;
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+}
+
+.navigation.dark .bottom-section {
+  background-color: #1e1e1e;
+  border-top: 1px solid #333333;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo svg {
+  width: 24px;
+  height: 24px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.navigation.dark .logo-text {
+  color: #ffffff;
+}
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  padding: 8px 12px;
+  gap: 8px;
+}
+
+.navigation.dark .search-box {
+  background-color: #333333;
+}
+
+.search-box svg {
+  color: #666666;
+  width: 16px;
+  height: 16px;
+}
+
+.navigation.dark .search-box svg {
+  color: #999999;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  color: #333333;
+}
+
+.navigation.dark .search-input {
+  color: #ffffff;
+}
+
+.search-input::placeholder {
+  color: #999999;
+}
+
+.frequently-used-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #666666;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.navigation.dark .section-title {
+  color: #999999;
+}
+
+.frequently-used-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.frequently-used-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 4px;
+}
+
+.frequently-used-item:hover {
+  background-color: #f0f0f0;
+}
+
+.navigation.dark .frequently-used-item:hover {
+  background-color: #333333;
+}
+
+.frequently-used-item svg {
+  color: #666666;
+  width: 16px;
+  height: 16px;
+}
+
+.navigation.dark .frequently-used-item svg {
+  color: #999999;
+}
+
+.frequently-used-item span {
+  font-size: 14px;
+  color: #333333;
+}
+
+.navigation.dark .frequently-used-item span {
+  color: #ffffff;
+}
+
+.categories-section {
+  margin-bottom: 20px;
+}
+
+.categories-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 4px;
+}
+
+.category-item:hover {
+  background-color: #f0f0f0;
+}
+
+.navigation.dark .category-item:hover {
+  background-color: #333333;
+}
+
+.category-icon {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-icon svg {
+  width: 16px;
+  height: 16px;
+  color: #666666;
+}
+
+.navigation.dark .category-icon svg {
+  color: #999999;
+}
+
+.category-item span {
+  font-size: 14px;
+  color: #333333;
+}
+
+.navigation.dark .category-item span {
+  color: #ffffff;
+}
+
+.workspace-section {
+  margin-bottom: 20px;
+}
+
+.workspace-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.workspace-item {
+  width: 100%;
+  height: 48px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navigation.dark .workspace-item {
+  background-color: #333333;
+}
+
+.workspace-item:hover {
+  background-color: #e0e0e0;
+}
+
+.navigation.dark .workspace-item:hover {
+  background-color: #404040;
+}
+
+.workspace-item svg {
+  width: 16px;
+  height: 16px;
+  color: #666666;
+}
+
+.navigation.dark .workspace-item svg {
+  color: #999999;
+}
+
+.footer-section {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.navigation.dark .footer-section {
+  border-top: 1px solid #333333;
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.footer-item:hover {
+  background-color: #f0f0f0;
+}
+
+.navigation.dark .footer-item:hover {
+  background-color: #333333;
+}
+
+.footer-item svg {
+  width: 16px;
+  height: 16px;
+  color: #666666;
+}
+
+.navigation.dark .footer-item svg {
+  color: #999999;
+}
+
+.footer-item span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+  flex: 1;
+}
+
+.navigation.dark .footer-item span {
+  color: #ffffff;
+}
+
+.footer-subtitle {
+  font-size: 12px;
+  color: #999999;
+  margin-top: 8px;
+  padding: 0 12px;
+}
+
+.navigation.dark .footer-subtitle {
+  color: #666666;
+}
+
+@media (max-width: 768px) {
+  .navigation {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .navigation.dark {
+    border-bottom: 1px solid #333333;
+  }
+  
+  .frequently-used-section,
+  .categories-section,
+  .workspace-section,
+  .footer-section {
+    display: none;
+  }
+}
+
+/* 滚动条样式 */
+.top-section::-webkit-scrollbar {
+  width: 4px;
+}
+
+.top-section::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.top-section::-webkit-scrollbar-thumb {
+  background: #e0e0e0;
+  border-radius: 2px;
+}
+
+.navigation.dark .top-section::-webkit-scrollbar-thumb {
+  background: #333333;
+}
+
+/* 选中分类的样式 */
+.category-item.active,
+.frequently-used-item.active {
+  background-color: #7c3aed;
+  color: white;
+}
+
+.category-item.active svg,
+.frequently-used-item.active svg {
+  color: white;
+}
+
+.category-item.active span,
+.frequently-used-item.active span {
+  color: white;
+}
